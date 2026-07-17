@@ -1,0 +1,8 @@
+# macOS / Editor cruft
+.DS_Store
+Thumbs.db
+
+# Obsidian local state (keep the vault, drop per-machine UI state)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
