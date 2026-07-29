@@ -2,7 +2,11 @@
 .DS_Store
 Thumbs.db
 
-# Obsidian local state (keep the vault, drop per-machine UI state)
-.obsidian/workspace*.json
-.obsidian/cache
+# Obsidian komplett ignorieren.
+# Frueher wurde nur der Per-Maschine-UI-State ausgeschlossen (workspace*.json,
+# cache) und der Rest getrackt. Das ist fuer einen Beispiel-Vault die falsche
+# Abwaegung: der .obsidian-Ordner wird fuer Demos ohnehin geloescht und neu
+# angelegt, getrackte app.json/graph.json/appearance.json wuerden dabei nur
+# Diff-Rauschen erzeugen.
+.obsidian/
 .trash/
